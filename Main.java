@@ -5,7 +5,7 @@ public class Main{
     public static void main(String[] args) throws IOException {
         int t = scanInt();
         while (t-- > 0) {
-            solve();
+            solve(); // start from here 
         }
     }
 
